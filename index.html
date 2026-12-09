@@ -11,7 +11,7 @@
 <meta property="og:title" content="Factory Labs">
 <meta property="og:description" content="A product studio. We build apps people keep. Home of Chronos, Joy and Neiro.">
 <meta property="og:url" content="https://factorylabs.app/">
-<meta property="og:image" content="https://factorylabs.app/assets/og.jpg">
+<meta property="og:image" content="https://factorylabs.app/assets/og.jpg?v=2">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -19,8 +19,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F3ECDF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1220" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='3.6 -1.5 51 51'%3E%3Cstyle%3Epath%7Bfill:%238A5C22%7D@media(prefers-color-scheme:dark)%7Bpath%7Bfill:%23D2A462%7D%7D%3C/style%3E%3Cpath d='M4.4 30.7C9 28.7 14.536 27.585 17.619 23.152A20 19.4 0 0 1 25.633 16.47L24.241 24.212L29.56 15.129A20 19.4 0 0 1 35.764 14.659L31.893 21.942L39.359 15.256A20 19.4 0 0 1 45.397 17.925L39.343 24.042L48.016 19.973A20 19.4 0 0 1 52.077 25.301L44.238 29.674L53.298 28.24A20 19.4 0 0 1 54.2 34H11.8C8.3 34 6.1 33 4.66 31.7Q4.04 31.12 4.4 30.7ZM12.5 29.1A1.9 1.9 0 1 0 16.3 29.1A1.9 1.9 0 1 0 12.5 29.1Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&text=Factory%20Labs&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600;1,8..60,700&display=swap">
 <style>
   :root {
@@ -94,7 +96,10 @@
   /* ---- shell --------------------------------------------------------- */
   .top, main, footer { position: relative; z-index: 2; width: 100%; max-width: 860px; margin: 0 auto; }
   .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 28px 28px 0; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; font: 700 16.5px/1 var(--serif); letter-spacing: -.01em; }
+  .brand { display: inline-flex; align-items: baseline; gap: 9px; color: inherit; text-decoration: none; font: 600 18px/1 "Newsreader", var(--serif); letter-spacing: -.016em; }
+  /* the hedgehog: flat underside sits on the text baseline; .74em tall at any text size */
+  .mark { width: 1.89em; height: .74em; color: var(--bronze); flex: none; transition: translate .6s cubic-bezier(.2,.7,.2,1); }
+  .brand:hover .mark { translate: -2px 0; }
 
   main { flex: 1; padding: clamp(60px, 12vh, 116px) 28px 40px; }
 
@@ -282,7 +287,8 @@
     padding: 24px 28px calc(30px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--divider); color: var(--ink-3); font-size: 14px;
   }
-  .foot-brand { display: inline-flex; align-items: center; gap: 9px; }
+  .foot-brand { display: inline-flex; align-items: baseline; gap: 8px; }
+  .foot-brand .mark { opacity: .8; }
   .foot-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
   footer a { color: var(--ink-2); text-decoration: none; transition: color .2s; }
   footer a:hover { color: var(--bronze); }
@@ -333,6 +339,7 @@
 
 <header class="top rise">
   <a class="brand" href="/" aria-label="Factory Labs — home">
+    <svg class="mark" viewBox="3.6 14 51 20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.4 30.7C9 28.7 14.536 27.585 17.619 23.152A20 19.4 0 0 1 24.031 17.295L22.946 25.005L27.188 15.831A20 19.4 0 0 1 30.801 14.882L27.955 22.374L33.942 14.602A20 19.4 0 0 1 37.969 14.948L33.506 21.86L40.781 15.68A20 19.4 0 0 1 44.62 17.441L38.715 23.462L46.869 18.989A20 19.4 0 0 1 49.925 22.013L42.783 26.877L51.435 24.157A20 19.4 0 0 1 53.241 28.064L45.095 31.543L53.885 30.57A20 19.4 0 0 1 54.2 34H11.8C8.3 34 6.1 33 4.66 31.7Q4.04 31.12 4.4 30.7ZM13.08 29A1.42 1.42 0 1 0 15.92 29A1.42 1.42 0 1 0 13.08 29Z"/></svg>
     <span>Factory Labs</span>
   </a>
 </header>
@@ -441,6 +448,7 @@
 
 <footer>
   <span class="foot-brand">
+    <svg class="mark" viewBox="3.6 14 51 20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.4 30.7C9 28.7 14.536 27.585 17.619 23.152A20 19.4 0 0 1 24.031 17.295L22.946 25.005L27.188 15.831A20 19.4 0 0 1 30.801 14.882L27.955 22.374L33.942 14.602A20 19.4 0 0 1 37.969 14.948L33.506 21.86L40.781 15.68A20 19.4 0 0 1 44.62 17.441L38.715 23.462L46.869 18.989A20 19.4 0 0 1 49.925 22.013L42.783 26.877L51.435 24.157A20 19.4 0 0 1 53.241 28.064L45.095 31.543L53.885 30.57A20 19.4 0 0 1 54.2 34H11.8C8.3 34 6.1 33 4.66 31.7Q4.04 31.12 4.4 30.7ZM13.08 29A1.42 1.42 0 1 0 15.92 29A1.42 1.42 0 1 0 13.08 29Z"/></svg>
     <span>© 2026 Factory Labs</span>
   </span>
   <nav class="foot-links" aria-label="Contact">
